@@ -1,0 +1,17 @@
+{
+  "name": "CostPerDay - 日均持有成本",
+  "short_name": "CostPerDay",
+  "description": "记录物品的日均持有成本",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#007aff",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
